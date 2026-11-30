@@ -51,7 +51,7 @@
         <acto actor="1V" tema="QH∴ 2V∴ y HH∴ que ocupáis mi Col∴, por orden del VM∴ os invito a que os unáis a él y a mí para abrir los trabajos de esta Respetable Logia en el Grado de Aprendiz Masón." />
         <acto actor="2V" tema="QQHH∴ de la Col∴ del Norte, por orden del VM∴ comunicada a mí por nuestro QH∴ 1V∴, os invito a que os unáis a él y a nosotros para abrir los trabajos de esta Respetable Logia en Grado de Aprendiz Masón. (Anunciado en mi Col∴, QH∴ 1V∴)." />
         <acto actor="1V" tema="Anunciado en ambas CCol∴, VM∴." />
-        <acto actor="VM" tema="Mis HH∴, en pie y al orden. [Da golpes de Mallete que repiten los Vigilantes] QH∴ MC∴, prended las tres Grandes Luces." />
+        <acto actor="VM" tema="Mis HH∴, en pie y al orden. [Da un golpe de Mallete que repiten los Vigilantes] QH∴ MC∴, prended las tres Grandes Luces." />
         <acto actor="2V" tema="Todo está justo y perfecto, VM∴." />
         <acto actor="VM" tema="Puesto que todo está justo y perfecto, y que es la hora en que los Aprendices Masones empiezan sus trabajos, uníos a mí, HH∴ míos, ALGDGADU∴ y en su nombre y bajo la obediencia de la Serenísima Gran Logia de Lengua Española para los Estados Unidos de América, Incorporada, declaro abiertos los trabajos de esta Respetable Logia en el Grado de Aprendiz Masón del Rito Escocés Antiguo y Aceptado. Queda prohibido a todo H∴ pasar de una a otra Col∴ ni cubrir el Templo sin permiso de su respectivo Vigilante; ni tratar asuntos políticos ni religiosos. A mí HH∴, por el signo y Batería de Grado. [Tomad asiento, QQHH∴]" />
       </parte>
@@ -63,6 +63,9 @@
     <seccion id="2" titulo="Asuntos Ordinarios del Taller">
       <parte titulo="Tabla de Trabajos (Balaustrada)">
         <acto actor="VM" tema="QQHH∴ 1V∴ y 2V∴, anunciad en vuestras respectivas CCol∴ que presten atención, que nuestro QH∴ Sec∴ va a dar lectura a la Plancha de nuestros últimos trabajos." />
+        <acto actor="1V" tema="QH∴ 2V∴ y HH∴ que ocupáis mi Col∴, por orden del VM∴ os invito que presten atención, que nuestro QH∴ Sec∴ va a dar lectura a la Plancha de nuestros últimos trabajos." />
+        <acto actor="2V" tema="QQHH∴ de la Col∴ del Norte, por orden del VM∴ comunicada a mí por nuestro QH∴ 1V∴, os invito que presten atención, que nuestro QH∴ Sec∴ va a dar lectura a la Plancha de nuestros últimos trabajos. (Anunciado en mi Col∴, QH∴ 1V∴)." />
+        <acto actor="1V" tema="Anunciado en ambas CCol∴, VM∴." />
         <acto actor="VM" tema="QQHH∴ 1V∴ y 2V∴, anunciad en vuestras respectivas CCol∴, como yo lo hago en Oriente, que está en consideración la Plancha trazada por nuestro QH∴ Sec∴; en tal sentido, si algún H∴ desea hacer uso de la palabra podéis concedérsela." />
         <acto actor="Sec" tema="[El QH∴ Sec∴ lee la Plancha de los últimos trabajos] [[INSTANCIA]]" />
         <acto actor="2V" tema="Reina el silencio en mi Col∴, H∴ 1V∴." />
