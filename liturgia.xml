@@ -111,10 +111,7 @@
         <acto actor="VM" tema="QH∴ Hos∴, cumplid con vuestro deber. [El H∴ Hos∴ se coloca entre CCol∴]" />
         <acto actor="1V" tema="VM∴, el H∴ Hos∴ se encuentra entre CCol∴ pronto para circular entre los HH∴." />
         <acto actor="VM" tema="Ordenad que circule empezando por mi derecha." />
-        <acto actor="1V" tema="QH∴ Hos∴, cumplid con vuestro deber. [El H∴ Hos∴, después de haber circulado, se coloca entre CCol∴] (Todos los HH tienen el deber de depositar en el saco lo más posible, sin perjudicar sus
-propias necesidades. Antes de hacer su ofrenda, lo que harán con la mano izquierda, deben
-saludar al Hospitalario. En ese mismo momento en que el Hospitalario inicie el recorrido, el Orad
-Fisc leerá “La Mejor Oración”)." />
+        <acto actor="1V" tema="QH∴ Hos∴, cumplid con vuestro deber. [El H∴ Hos∴, después de haber circulado, se coloca entre CCol∴] (Todos los HH tienen el deber de depositar en el saco lo más posible, sin perjudicar sus propias necesidades. Antes de hacer su ofrenda, lo que harán con la mano izquierda, deben saludar al Hospitalario. En ese mismo momento en que el Hospitalario inicie el recorrido, se leerá “La Mejor Oración”)." />
         <acto actor="Hos" tema="QH∴ 1V∴, he cumplido vuestro mandato." />
         <acto actor="1V" tema="VM∴, el tronco de beneficencia, después de circular por los cuatro puntos cardinales del Templo, se encuentra nuevamente entre CCol∴." />
         <acto actor="VM" tema="Ordenad que ocupe su puesto y nos dé cuenta de su contenido." />
