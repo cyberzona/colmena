@@ -109,12 +109,15 @@
         <acto actor="2V" tema="Anunciado en la Col∴ del Mediodía, H∴ 1V∴." />
         <acto actor="1V" tema="Anunciado en ambas CCol∴, VM∴." />
         <acto actor="VM" tema="QH∴ Hos∴, cumplid con vuestro deber. [El H∴ Hos∴ se coloca entre CCol∴]" />
-        <acto actor="1V" tema="VM∴, el H∴ Hos∴ se encuentra entre CCol∴ pronto para circular entre los HH∴." />
-        <acto actor="VM" tema="Ordenad que circule empezando por mi derecha." />
-        <acto actor="1V" tema="QH∴ Hos∴, cumplid con vuestro deber. [El H∴ Hos∴, después de haber circulado, se coloca entre CCol∴. Todos tienen el deber de depositar en el saco lo más posible, sin perjudicar sus propias necesidades. Antes de hacer su ofrenda, lo que harán con la mano izquierda, deben saludar al Hospitalario. En ese mismo momento en que el Hospitalario inicie el recorrido, se leerá 'La Mejor Oración']" />
-        <acto actor="Hos" tema="QH∴ 1V∴, he cumplido vuestro mandato." />
-        <acto actor="1V" tema="VM∴, el tronco de beneficencia, después de circular por los cuatro puntos cardinales del Templo, se encuentra nuevamente entre CCol∴." />
-        <acto actor="VM" tema="Ordenad que ocupe su puesto y nos dé cuenta de su contenido." />
+        <acto actor="1V" tema="VM∴, el QH∴ Hos∴ se encuentra en Occidente y entre CCol∴ y espera vuestras órdenes." />
+        <acto actor="VM" tema="QH∴ 1V∴, comunicadle que pase a la mesa del QH∴ OF∴ a rendir cuenta de su cometido." />
+        <acto actor="1V" tema="QH∴ Hos∴, pasad a la mesa del QH∴ OF∴ a rendir cuenta de vuestro cometido. [Mientras el QH∴ OF∴ cuenta lo recaudado por el QH∴ Hos∴, el VM∴ anunciará:]" />
+        <acto actor="VM" tema="QQHH∴ 1V∴ y 2V∴, anunciad en vuestras respectivas CCol∴, como lo hago yo en Oriente, que lo recaudado por el QH∴ Hos∴ está siendo contado por el QH∴ OF∴, será anotado en el Trazado y entregado a los OOfic∴ respectivos para lo que tiene acordado la Logia." />
+        <acto actor="1V" tema="QQHH∴ que decoran mi Col∴, de parte del VM∴ se os anuncia que lo recaudado por el QH∴ Hos∴ está siendo contado por el QH∴ OF∴, será anotado en el Trazado y entregado a los OOfic∴ respectivos para lo que tiene acordado la Logia." />
+        <acto actor="2V" tema="QQHH∴ que decoran mi Col∴, de parte del VM∴ se os anuncia que lo recaudado por el QH∴ Hos∴ está siendo contado por el QH∴ OF∴, será anotado en el Trazado y entregado a los OOfic∴ respectivos para lo que tiene acordado la Logia. Está anunciado, VM∴." />
+        <acto actor="OF" tema="[El QH∴ OF∴ contará lo recaudado y notificará el resultado al VM∴:] VM∴, el Saco de Beneficencia produjo la cantidad de ... medallas profanas." />
+        <acto actor="VM" tema="QQHH∴ 1V∴ y 2V∴, anunciad en vuestras CCol∴, como lo hago yo en Oriente, que el Saco de Beneficencia ha sido contado por el QH∴ OF∴ y produjo la cantidad de ... medallas profanas." />
+        <acto actor="1V" tema="QQHH∴ de mi Col∴, de parte del VM∴ se os anuncia que el Saco de Beneficencia ha sido contado por el QH∴ OF∴ y produjo la cantidad de ... medallas profanas." />
       </parte>
     </seccion>
 
