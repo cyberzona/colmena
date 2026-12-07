@@ -47,7 +47,7 @@
         <acto actor="2V" tema="La hora de empezar, mediodía en punto, VM∴." />
       </parte>
       <parte titulo="Declaración de Apertura">
-        <acto actor="VM" tema="Siendo mediodía en punto, hora en que los Aprendices Masones abren sus trabajos, QQHH∴ 1V∴ y 2V∴, servíos invitar a los obreros que ocupan vuestras respectivas CCol∴, como yo a los de Oriente, para que se unan a vosotros y a mí a fin de abrir los trabajos de esta Augusta y Respetable Logia." />
+        <acto actor="VM" tema="Siendo mediodía en punto, hora en que los Aprendices Masones abren sus trabajos, QQHH∴ 1V∴ y 2V∴, servíos invitar a los obreros que ocupan vuestras respectivas CCol∴, como yo a los de Oriente, para que se unan a vosotros y a mí a fin de abrir los trabajos de esta Augusta y Respetable Logia {{logia}}." />
         <acto actor="1V" tema="QH∴ 2V∴ y HH∴ que ocupáis mi Col∴, por orden del VM∴ os invito a que os unáis a él y a mí para abrir los trabajos de esta Respetable Logia en el Grado de Aprendiz Masón." />
         <acto actor="2V" tema="QQHH∴ de la Col∴ del Norte, por orden del VM∴ comunicada a mí por nuestro QH∴ 1V∴, os invito a que os unáis a él y a nosotros para abrir los trabajos de esta Respetable Logia en Grado de Aprendiz Masón. (Anunciado en mi Col∴, QH∴ 1V∴)." />
         <acto actor="1V" tema="Anunciado en ambas CCol∴, VM∴." />
